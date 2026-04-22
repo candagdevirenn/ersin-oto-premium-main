@@ -1,0 +1,14 @@
+.git
+.gitignore
+README.md
+.env.example
+.env.local
+.env.*.local
+.eslintcache
+*.tsbuildinfo
+dist
+node_modules
+bun.lock
+bun.lockb
+vitest.config.ts
+src/test
